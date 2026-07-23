@@ -26,3 +26,8 @@ Thumbs.db
 # Codex-local state
 .agents/
 .codex/
+HANDOFF.md
+
+# Optional local research inputs and copyrighted references
+data/
+reference/
