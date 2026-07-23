@@ -1,0 +1,16 @@
+* text=auto
+
+# Keep source and documentation stable across Windows and Linux checkouts.
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+
+# Generated artifacts are hashed byte-for-byte in run_metadata.json.
+outputs/stage3_repeated_resampling/** -text
+
+# Explicit binary research and figure files.
+*.xlsx binary
+*.png binary
+*.pdf binary

@@ -1,0 +1,200 @@
+{
+  "GBR": {
+    "n_estimators": [
+      50,
+      75,
+      100,
+      150,
+      200,
+      250
+    ],
+    "learning_rate": "loguniform[0.01, 0.25]",
+    "max_depth": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "min_samples_split": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "min_samples_leaf": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "subsample": "uniform[0.60, 1.00]",
+    "max_features": [
+      null,
+      "sqrt",
+      0.5,
+      0.75,
+      1.0
+    ],
+    "loss": [
+      "squared_error",
+      "huber",
+      "absolute_error"
+    ]
+  },
+  "ABR": {
+    "n_estimators": [
+      25,
+      50,
+      75,
+      100,
+      150,
+      200,
+      250
+    ],
+    "learning_rate": "loguniform[0.01, 1.00]",
+    "loss": [
+      "linear",
+      "square",
+      "exponential"
+    ],
+    "estimator_max_depth": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "estimator_min_samples_split": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "estimator_min_samples_leaf": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "XGB": {
+    "n_estimators": [
+      50,
+      75,
+      100,
+      150,
+      200,
+      250,
+      300
+    ],
+    "learning_rate": "loguniform[0.01, 0.25]",
+    "max_depth": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "min_child_weight": [
+      1,
+      2,
+      3,
+      5,
+      8
+    ],
+    "subsample": "uniform[0.60, 1.00]",
+    "colsample_bytree": "uniform[0.60, 1.00]",
+    "gamma": [
+      0.0,
+      0.01,
+      0.05,
+      0.1,
+      0.2
+    ],
+    "reg_alpha": [
+      0.0,
+      0.001,
+      0.01,
+      0.1,
+      1.0
+    ],
+    "reg_lambda": [
+      0.1,
+      0.5,
+      1.0,
+      5.0,
+      10.0
+    ]
+  },
+  "KNR": {
+    "pipeline": "StandardScaler -> KNeighborsRegressor",
+    "n_neighbors": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "weights": [
+      "uniform",
+      "distance"
+    ],
+    "p": [
+      1,
+      2
+    ],
+    "leaf_size": [
+      10,
+      20,
+      30,
+      40,
+      50
+    ]
+  },
+  "RFR": {
+    "n_estimators": [
+      75,
+      100,
+      150,
+      200,
+      250,
+      300
+    ],
+    "max_depth": [
+      null,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "min_samples_split": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "min_samples_leaf": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "max_features": [
+      "sqrt",
+      0.5,
+      0.75,
+      1.0
+    ],
+    "bootstrap": [
+      true
+    ]
+  }
+}

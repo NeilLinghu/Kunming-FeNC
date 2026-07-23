@@ -1,0 +1,20 @@
+name: Validate committed Stage 3 results
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Install pinned dependencies
+        run: python -m pip install -r requirements-stage3.txt
+      - name: Validate data, metrics, hashes, and figures
+        run: python -m unittest discover -s tests -v

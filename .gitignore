@@ -1,0 +1,28 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+.conda/
+.ipynb_checkpoints/
+
+# Local plotting and scratch data
+.mplconfig/
+tmp/
+
+# Spreadsheet lock files
+~$*.xls*
+
+# Editor and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Codex-local state
+.agents/
+.codex/

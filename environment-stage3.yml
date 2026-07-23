@@ -1,0 +1,8 @@
+name: kunming-fenc-stage3
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13.9
+  - pip
+  - pip:
+      - -r requirements-stage3.txt
